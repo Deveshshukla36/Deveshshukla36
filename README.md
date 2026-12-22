@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://deveshshuklamyportfolio.framer.website/"><img src="https://img.shields.io/badge/portfolio-0b1020?style=for-the-badge&logo=framer&logoColor=4fbcff" alt="Portfolio" /></a>
+  <a href="https://deveshshukla36.github.io"><img src="https://img.shields.io/badge/portfolio-0b1020?style=for-the-badge&logo=githubpages&logoColor=4fbcff" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/devesh-shukla-291009241/"><img src="https://img.shields.io/badge/linkedin-0b1020?style=for-the-badge&logo=linkedin&logoColor=4fbcff" alt="LinkedIn" /></a>
   <a href="mailto:devesh19591@gmail.com"><img src="https://img.shields.io/badge/email-0b1020?style=for-the-badge&logo=gmail&logoColor=4fbcff" alt="Email" /></a>
 </p>
